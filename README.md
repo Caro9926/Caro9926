@@ -7,7 +7,6 @@ Welcome to my space on GitHub. I am an economist from Universidad de Piura, pass
 - 💼 Currently, I am working on El Niño preparedness in northern Peru, designing and leading the quantitative data collection for a cash and voucher assistance (CVA) feasibility assessment in Piura, Tumbes, Lambayeque and Lima.
 - 🚀 I designed and built **Frida ToC** together with <a href="https://www.thewhyhub.com/">The Why Hub</a>, where I worked as a Product Designer. Frida ToC is a chatbot that helps you build your Theory of Change from scratch and align it with funding applications or your strategic planning.
 - 💡 I also lead initiatives such as [Debug Colectiva](https://github.com/DebugColectiva), a program that empowers women researchers and professionals in the social sciences to build technical and open projects on GitHub.
-- 🏰 I speak English at an advanced level and French at an intermediate level.
 - 🎓 Certified Data Scientist and Data Analyst. I also build AI-powered apps and chatbots, using LLMs and RAG to turn data into practical tools for social impact.
 - 🌱 Always learning and looking for new challenges. I am open to new opportunities and collaborations, so feel free to reach out!
 
