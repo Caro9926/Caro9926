@@ -1,9 +1,10 @@
 # ¡Hi, I am Carolina! 👋 Je suis Carolina! :rainbow: Hola, soy Carolina! :peru:
 
-Welcome to my space on GitHub. I am passionate about integrating programming tools into impact evaluation projects. Here you will find a variety of projects and contributions that reflect my journey not only in the world of programming, but also in research for development, and Monitoring & Evaluation.
+Welcome to my space on GitHub. I am an economist from Universidad de Piura, passionate about integrating programming tools into impact evaluation projects. Here you will find a variety of projects and contributions that reflect my journey not only in the world of programming, but also in research for development, and Monitoring & Evaluation.
 
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> Little things about me 
 
+- 💼 Currently, I am working on El Niño preparedness in northern Peru, designing and leading the quantitative data collection for a cash and voucher assistance (CVA) feasibility assessment in Piura, Tumbes, Lambayeque and Lima.
 - 🚀 I designed and built **Frida ToC** together with <a href="https://www.thewhyhub.com/">The Why Hub</a>, where I worked as a Product Designer. Frida ToC is a chatbot that helps you build your Theory of Change from scratch and align it with funding applications or your strategic planning.
 - 🌱 I am always learning and looking for new challenges.  
 - 💡 I also lead initiatives such as [Debug Colectiva](https://github.com/DebugColectiva), a program that empowers women researchers and professionals in the social sciences to build technical and open projects on GitHub.
