@@ -12,8 +12,7 @@ Welcome to my space on GitHub. I am an economist from Universidad de Piura, pass
 
 ## <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif"  width="50"> Featured Repositories
 
-## 📁 Featured Projects
-
+## 📁 Data & Research Tools
 - 🌐 [Portfolio:](https://caro9926.github.io/) My personal website.  
 - 📇 [Parsing Invoices Chile and Peru:](https://github.com/Caro9926/Parsing_Invoices_Chile_Peru) Code to extract information from electronic invoices from Chile and Peru.
 - 🔉 [DTMF Audio Processor](https://github.com/Caro9926/DTMF_Audio): Script in Python that decodes and processes DTMF tones from recorded calls, providing a command-line workflow to extract numeric responses and integrate them into survey platforms like SurveyCTO.
