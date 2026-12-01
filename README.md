@@ -6,11 +6,10 @@ Welcome to my space on GitHub. I am an economist from Universidad de Piura, pass
 
 - 💼 Currently, I am working on El Niño preparedness in northern Peru, designing and leading the quantitative data collection for a cash and voucher assistance (CVA) feasibility assessment in Piura, Tumbes, Lambayeque and Lima.
 - 🚀 I designed and built **Frida ToC** together with <a href="https://www.thewhyhub.com/">The Why Hub</a>, where I worked as a Product Designer. Frida ToC is a chatbot that helps you build your Theory of Change from scratch and align it with funding applications or your strategic planning.
-- 🌱 I am always learning and looking for new challenges.  
 - 💡 I also lead initiatives such as [Debug Colectiva](https://github.com/DebugColectiva), a program that empowers women researchers and professionals in the social sciences to build technical and open projects on GitHub.
-- 🏰 I have an advanced level of English and I am intermediate level on French.  
-- 🎓 Certified Data Scientist and Data Analyst.
-- 🔍 Currently open to new opportunities. Feel free to reach out!
+- 🏰 I speak English at an advanced level and French at an intermediate level.
+- 🎓 Certified Data Scientist and Data Analyst. I also build AI-powered apps and chatbots, using LLMs and RAG to turn data into practical tools for social impact.
+- 🌱 Always learning and looking for new challenges. I am open to new opportunities and collaborations, so feel free to reach out!
 
 ## <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif"  width="50"> Featured Repositories
 
@@ -48,7 +47,8 @@ Welcome to my space on GitHub. I am an economist from Universidad de Piura, pass
 <!-- BLOG-POST-LIST:START -->  
 Economics and data science articles I have written: 
 <!-- BLOG-POST-LIST:END -->  
-- <div align="left"> <a href="https://saavedrac.substack.com/p/el-dato-detras-del-dato">The Data Behind the Data</div> 
+- <div align="left"> <a href="https://saavedrac.substack.com/p/el-dato-detras-del-dato"> The Data Behind the Data</div> 
+- <div align="left"> <a href="https://saavedrac.substack.com/p/mas-papers-o-mejores-politicas-publicas"> More Research or Better Public Policies?</div> 
 - <div align="left"> <a href="https://saavedrac.substack.com/p/enumerators-as-the-hidden-protagonists"> Enumerators as the Hidden Protagonists of Research </div> 
 - <div align="left"> <a href="https://saavedrac.substack.com/publish/posts/detail/176450408?referrer=%2Fpublish%2Fposts%2Fpublished/"> Social Barrism as a Measurable Ecosystem for Social Change </div> 
 - <div align="left"><a href="https://saavedrac.substack.com/p/dual-tone-multiple-frequency-dtmf?r=ubhw0"> Dual-Tone Multiple Frequency (DTMF): Applications in Safe and Gender-Sensitive Phone Surveys </div>  
